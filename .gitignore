@@ -1,0 +1,69 @@
+# ===== Build outputs =====
+target/
+build/
+out/
+
+# ===== Maven =====
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# (Do NOT ignore the Maven wrapper; keep .mvn/wrapper/maven-wrapper.jar committed)
+
+# ===== Logs & runtime dumps =====
+*.log
+*.out
+hs_err_pid*
+replay_pid*
+
+# ===== Archives / binaries =====
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.rar
+*.7z
+*.class
+
+# ===== IDEs =====
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+# Eclipse / Spring Tool Suite
+.project
+.classpath
+.settings/
+.springBeans
+.sts4-cache
+.apt_generated
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+# VS Code
+.vscode/
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Databases (optional) =====
+*.h2.db
+*.mv.db
+
+# ===== Spring config =====
+# Ignore profile-specific configs/secrets; keep base files tracked
+application-*.yml
+application-*.yaml
+application-*.properties
+!application.yml
+!application.yaml
+!application.properties
